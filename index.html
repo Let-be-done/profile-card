@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+<style>
+    @import url('https://fonts.googleapis.com/css2?family=Satisfy&display=swap');
+    *{
+        padding: 0;
+        margin: 0;
+        box-sizing: border-box;
+        
+    }
+    body{
+        background-color: rgb(238, 211, 238);
+    }
+    .container{
+        display: flex;
+        justify-content: center;
+        gap: 40px;
+    }
+    .god-img{
+        width: 80px;
+        height: 80px;
+    }
+    .right_side{
+        margin-top: 110px;
+        background-color:rgb(228, 181, 240);
+        height: 550px;
+        width: 550px;
+        margin-left: 70px;
+        border-radius: 34px;
+        display: flex;
+        flex-direction: column;
+        align-items:center;
+        box-shadow: 0 5px 15px rgba(212, 118, 210, 0.2);
+    }
+    .left_side{
+        margin-top: 261px;
+        font-size: 37px;
+        border-left: 18px solid rgb(110, 16, 136);
+        padding-left: 35px;
+        border-radius: 10%;
+        color: rgb(110, 16, 136);
+        font-family: "Satisfy", cursive;
+        font-weight: 400;
+        font-style: normal;
+        scale: 1.1;
+    }   
+    .image{
+        width: 550px;
+        height: 145px;
+        background-color: rgb(110, 16, 136);
+        border-radius: 25px 25px 0px 0px;
+    }
+    .right_side .image .god-img{
+        height: 160px;
+        width: 160px;
+        margin-left: 193px;
+        margin-top: 23px;
+        border: 1px solid rgb(110, 16, 136);
+        padding: 2px;
+        border-radius: 50%;
+        object-fit:cover;
+        filter: grayscale();
+        scale: 0.9;
+    }
+    .right_side .text-data{
+        margin-top: 50px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        font-family: "Anton", sans-serif;
+        font-weight: 400;
+        font-style: normal;
+    }
+    .right_side .text-data .name{
+        font-size:27px;      
+        color: rgb(110, 16, 136);
+    }
+    .right_side .text-data .who{
+        font-size: 20px;
+        font-weight: 500;
+        color: rgb(110, 16, 136);
+    }
+    .right_side .media_app{
+        margin-top: 18px;
+        display: flex;
+        gap:70px;
+    }
+    .right_side .media_app a{
+        background-color: rgb(205, 116, 227) ;
+        border-radius: 50%;
+        height: 40px;
+        width: 40px;
+        color:rgb(110, 16, 136);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-decoration: none;
+    }
+    .right_side .media_app .icon{
+        font-size: 21px;
+    }
+    .media_button{
+        margin-top: 34px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 30px;
+    }
+    .media_button button{
+        height: 43px;
+        width: 180px;
+        font-size: 25px;
+        border-radius: 27px;
+        font-weight: 500;
+        background-color: rgb(113, 25, 138);
+        color: rgb(220, 170, 234);
+        border: none;
+    }
+    .media_icon{
+        margin-top: 27px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 90px;
+    }
+    .media_icon .icon_2{
+        color: rgb(110, 16, 136);
+        font-size: 24px;
+        font-weight: 500;
+        filter: none;
+        scale: 0.7;
+    }
+    .line{
+        margin-top: 18px;
+    }
+    .line1{
+        font-size: 23px;
+        font-weight:300;
+        color: rgb(110, 16, 136);
+        font-family:Verdana, Geneva, Tahoma, sans-serif;
+        word-spacing: 1px;
+        letter-spacing: 0px;
+
+    }
+    .line1:hover{
+        color: rgb(6, 164, 6);
+        font-size: 25px;
+        font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    }
+    .media_button button:hover{
+        background-color: rgb(133, 25, 163);
+
+    }
+    .media_button button:focus{
+        background-color: rgb(133, 25, 163);
+
+    }
+    .right_side .image .god-img:hover{
+        scale: 1;
+        transition: all 0.8s ease-in-out;
+        filter: none;
+    }
+    .media_icon span:hover{
+        filter: grayscale();
+        scale: 1;
+        transition: all 0.7s ease-in;
+        filter: contrast();
+    }
+    .right_side .media_app a:hover{
+        background-color: rgb(161, 28, 168);
+    }
+    .right_side .media_app .icon:hover{
+        color: #ccc;
+    }
+    .left_side:hover{
+        scale: 1.2;
+        transition: all 0.8s ease-in-out;
+    }
+</style>
+<body>
+    <div class="container">
+    <div class="left_side">
+        <h1>Shiv</h1>
+        <h1>Card</h1>
+        <h1>UI Design</h1>
+    </div>
+    <div class="right_side">
+        <div class="image">
+            <img src="./images/sshiv.jpg" alt="image" class="god-img">
+        </div>
+        <div class="text-data">
+            <h1 class="name">SHIV JII</h1>
+            <p class="who">Director Of Universe</p>
+        </div>
+          <div class="media_app">
+            <a href="https://www.bing.com/search?q=night+view+shivjii&form=ANNTH1&refig=6991a41c24b74a7087066784efb1303f&pc=HCTS" class="icon"><i class="bx bx-burst bx-moon"></i></a>
+            <a href="https://www.bing.com/search?q=cloud+rain+shiv&form=ANNTH1&refig=6991a41c24b74a7087066784efb1303f&pc=HCTS" class="icon"><i class="bx bx-burst bx-cloud-rain"></i></a>
+            <a href="https://www.bing.com/images/search?q=love+shivjii&form=HDRSC3&first=1" class="icon"><i class="bx bx-burst bx-donate-heart"></i></a>
+            <a href="https://www.bing.com/images/search?q=water+shivjii&FORM=HDRSC3" class="icon"><i class="bx bx-burst bx-water"></i></a>
+          </div>
+        <div class="media_button">
+            <button>Subscribe</button>
+            <button>Message</button>
+        </div>
+        <div class="media_icon">
+            <span class="icon_2"><i class="bx bx-heart"></i></span>
+            <span class="icon_2"><i class="bx bx-share"></i></span>
+            <span class="icon_2"><i class="bx bx-envelope"></i></span>
+        </div>
+        <div class="line">
+            <p class="line1">it's not about perfection💎</p>
+            <p class="line1">it's about real heart relief💫</p>
+        </div>
+        </div>
+        </div>
+</body>
+</html>
